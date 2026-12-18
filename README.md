@@ -50,10 +50,6 @@
 </p>
 
 <p align="center">
-  <a href="https://stats.hyo.dev/stats/syals21"><img src="https://stats.hyo.dev/api/github-stats-advanced?login=syals21" width="600" alt="GitHub stats for Syals21" /></a>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Syals21&background=140b30&border=4a3487&ring=8f6bff&fire=ffd28a&currStreakNum=f5f1ff&sideNums=f5f1ff&currStreakLabel=ffd28a&sideLabels=b9aedb&dates=b9aedb" width="600" alt="GitHub contribution streak" />
 </p>
 
@@ -61,10 +57,4 @@
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
-</p>
-
-<h3 align="center">🔝 Top Contributed Repo</h3>
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Syals21&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Repositories Syals21 contributes to most" />
 </p>
