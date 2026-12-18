@@ -28,17 +28,16 @@
 <h3 align="center"><img src="assets/section-projects.svg" width="100%" alt="Projects" /></h3>
 
 <p align="center">
+  <a href="https://github.com/MariaDB-Hackathon-MY-2026/securevault"><img src="assets/project-securevault.svg" width="410" alt="SecureVault: encrypted file storage with resumable uploads, safe sharing and AI search. Next.js, TypeScript, MariaDB. Grand Prize winner at the MariaDB Hackathon." /></a>
+  <a href="https://github.com/Zikri809/UTMxHackathon"><img src="assets/project-harvest.svg" width="410" alt="Harvest Calendar: vertical farming planner prototype that estimates when each crop will be ready. Next.js, TypeScript. Built for UTMxHackathon." /></a>
+  <a href="https://github.com/aizatsaidi/parceltrack-lite"><img src="assets/project-parceltrack.svg" width="410" alt="ParcelTrack Lite: secure courier tracking with QR labels. I built parcel registration and tracking in a team of 3. Python, Flask, MySQL." /></a>
   <a href="https://github.com/Syals21/HandGestureMath-AI-Quiz"><img src="assets/project-hand-math.svg" width="410" alt="Hand Gesture Math Quiz: a touchless maths game you answer by holding up fingers in front of your webcam. JavaScript, MediaPipe." /></a>
-  <a href="https://github.com/Syals21/Modelling_Simulation_Assign2"><img src="assets/project-triage.svg" width="410" alt="Emergency Triage Simulator: routes patients between ICU, ER and Fast Track by severity and waiting time. JavaScript, GNU Octave." /></a>
-  <a href="https://github.com/Syals21/Social_Network_Assign3Modelling"><img src="assets/project-opinion.svg" width="410" alt="Social Opinion Model: agent-based model of how influencers and experts shift opinion in a social network. GNU Octave, JavaScript." /></a>
-  <a href="https://github.com/Syals21/unifind_flutter_app"><img src="assets/project-unifind.svg" width="410" alt="UniFind: campus lost-and-found app to post, search and claim items from your phone. Flutter, PHP, SQLite." /></a>
 </p>
 
 <p align="center">
-  <b>Try it in your browser:</b>
-  <a href="https://syals21.github.io/HandGestureMath-AI-Quiz/">Math quiz</a> ·
-  <a href="https://syals21.github.io/Modelling_Simulation_Assign2/">Triage simulator</a> ·
-  <a href="https://syals21.github.io/Social_Network_Assign3Modelling/">Opinion model</a>
+  <b>Explore more:</b>
+  <a href="https://syals21.github.io/HandGestureMath-AI-Quiz/">Play the math quiz</a> ·
+  <a href="https://mariadb-hackathon-my-2026.github.io/securevault/">Read the SecureVault docs</a>
 </p>
 
 <h3 align="center"><img src="assets/section-stats.svg" width="100%" alt="GitHub Stats" /></h3>
