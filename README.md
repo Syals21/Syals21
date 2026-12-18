@@ -1,48 +1,47 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand%20Medium-Light%20Skin%20Tone.png" alt="Waving Hand" width="60" height="60" />
-  
-  <h1>Hey there, I'm Muhammad Syabil! 🚀</h1>
-  
-  <a href="https://github.com/Syals21">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&pause=1000&color=783FFD&center=true&vCenter=true&width=800&height=50&lines=Welcome+To+My+Profile+%F0%9F%91%8B;Computer+Science+Student+at+UUM+%F0%9F%8E%93;Aspiring+Software+and+AI+Developer+%F0%9F%92%BB" alt="Typing Animation" />
-  </a>
-  
-  <p><i>Turning coffee into code, exploring machine learning, and designing clean interfaces.</i></p>
-</div>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Hi, I'm Muhammad Syabil. I build apps, simulations and AI projects." />
+</p>
 
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4520-a44b-11eb-8682-7af694749151.gif" width="100%" alt="divider">
-</div>
+<p align="center">
+  Computer Science student at <b>Universiti Utara Malaysia</b>, working towards software and AI development.
+</p>
 
-# 
-<img align="center" src="https://zane-nostalgia.kiyo-n-zane.com/scenes/cubes/api?height=50&width=2000&bannerText=%F0%9F%8C%90+Socials%3A&bannerColor=%23b9fdfc&color=%23783ffd&backgroundColor=%230f0318&animateVariant=random&geoSeed=YmohwyoAOt" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhd-syabil-195210339"><img src="https://img.shields.io/badge/LinkedIn-6D3FE0?style=for-the-badge" height="32" alt="LinkedIn" /></a>
+  <a href="mailto:syabil1212@gmail.com"><img src="https://img.shields.io/badge/Email-6D3FE0?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Email" /></a>
+  <a href="https://instagram.com/Sundae.y_"><img src="https://img.shields.io/badge/Instagram-6D3FE0?style=for-the-badge&logo=instagram&logoColor=white" height="32" alt="Instagram" /></a>
+</p>
 
-<a href="https://instagram.com/Sundae.y_">
-  <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge" height="80">
-</a>
+## Featured projects
 
-<a href="https://www.linkedin.com/in/muhd-syabil-195210339">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge" height="80">
-</a>
+<p align="center">
+  <a href="https://github.com/Syals21/HandGestureMath-AI-Quiz"><img src="assets/project-hand-math.svg" width="410" alt="Hand Gesture Math Quiz: a touchless maths game you answer by holding up fingers in front of your webcam. JavaScript, MediaPipe." /></a>
+  <a href="https://github.com/Syals21/Modelling_Simulation_Assign2"><img src="assets/project-triage.svg" width="410" alt="Emergency Triage Simulator: routes patients between ICU, ER and Fast Track by severity and waiting time. JavaScript, GNU Octave." /></a>
+  <a href="https://github.com/Syals21/Social_Network_Assign3Modelling"><img src="assets/project-opinion.svg" width="410" alt="Social Opinion Model: agent-based model of how influencers and experts shift opinion in a social network. GNU Octave, JavaScript." /></a>
+  <a href="https://github.com/Syals21/unifind_flutter_app"><img src="assets/project-unifind.svg" width="410" alt="UniFind: campus lost-and-found app to post, search and claim items from your phone. Flutter, PHP, SQLite." /></a>
+</p>
 
-<a href="mailto:syabil1212@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" height="80">
-</a>
+<p align="center">
+  <b>Try it in your browser:</b>
+  <a href="https://syals21.github.io/HandGestureMath-AI-Quiz/">Math quiz</a> ·
+  <a href="https://syals21.github.io/Modelling_Simulation_Assign2/">Triage simulator</a> ·
+  <a href="https://syals21.github.io/Social_Network_Assign3Modelling/">Opinion model</a>
+</p>
 
-#
-<img align="center" src="https://zane-nostalgia.kiyo-n-zane.com/scenes/cubes/api?height=200&width=2200&bannerText=%F0%9F%92%BB+Tech+Stack%3A&bannerColor=%23b9fdfc&color=%23783ffd&backgroundColor=%230f0318&animateVariant=random&geoSeed=YmohwyoAOt" />
+## Tech stack
 
-[![My Skills](https://skillicons.dev/icons?i=github,vscode,java,py,mysql,html,octave,flutter,docker,nodejs,figma,linkedin,discord,instagram,figma&theme=dark)](https://skillicons.dev)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,dart,js,php,html,octave,flutter,nodejs,mysql,sqlite,docker,git,github,vscode,figma&theme=light&perline=8" />
+    <img src="https://skillicons.dev/icons?i=py,java,dart,js,php,html,octave,flutter,nodejs,mysql,sqlite,docker,git,github,vscode,figma&theme=dark&perline=8" alt="Python, Java, Dart, JavaScript, PHP, HTML, Octave, Flutter, Node.js, MySQL, SQLite, Docker, Git, GitHub, VS Code, Figma" />
+  </picture>
+</p>
 
-# 
-<img align="center" src="https://zane-nostalgia.kiyo-n-zane.com/scenes/cubes/api?height=200&width=2200&bannerText=%F0%9F%93%8A+GitHub+Stats%3A&bannerColor=%23b9fdfc&color=%23783ffd&backgroundColor=%230f0318&animateVariant=random&geoSeed=YmohwyoAOt" />
+## A year of contributions
 
-<a href="https://stats.hyo.dev/stats/syals21"><img src="https://stats.hyo.dev/api/github-stats-advanced?login=syals21" width="600" /></a>
-[![Syals github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Syals21&theme=tokyo-night)](https://github.com/Syals21/github-readme-activity-graph)
-#
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Syals21&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season-animate.svg" />
+    <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D chart of GitHub contributions over the past year, with language breakdown" />
+  </picture>
+</p>
