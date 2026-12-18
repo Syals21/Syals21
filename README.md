@@ -11,9 +11,9 @@
 <h3 align="center"><img src="assets/section-socials.svg" width="100%" alt="Socials" /></h3>
 
 <p align="center">
-  <a href="https://instagram.com/Sundae.y_"><img src="https://img.shields.io/badge/Instagram-6D3FE0?style=for-the-badge&logo=instagram&logoColor=white" height="36" alt="Instagram" /></a>
-  <a href="https://www.linkedin.com/in/muhd-syabil-195210339"><img src="https://img.shields.io/badge/LinkedIn-6D3FE0?style=for-the-badge" height="36" alt="LinkedIn" /></a>
-  <a href="mailto:syabil1212@gmail.com"><img src="https://img.shields.io/badge/Email-6D3FE0?style=for-the-badge&logo=gmail&logoColor=white" height="36" alt="Email" /></a>
+  <a href="https://instagram.com/Sundae.y_"><img src="assets/social-instagram.svg" width="250" alt="Instagram: @Sundae.y_" /></a>
+  <a href="https://www.linkedin.com/in/muhd-syabil-195210339"><img src="assets/social-linkedin.svg" width="250" alt="LinkedIn: Muhammad Syabil" /></a>
+  <a href="mailto:syabil1212@gmail.com"><img src="assets/social-email.svg" width="250" alt="Email: syabil1212@gmail.com" /></a>
 </p>
 
 <h3 align="center"><img src="assets/section-stack.svg" width="100%" alt="Tech Stack" /></h3>
